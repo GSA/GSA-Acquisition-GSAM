@@ -19,14 +19,15 @@
              xtrf="Volume"
              xtrc="GSAM_a123.html"
              audience="GSAM_a123">
-      <topicref navtitle="General Services Administration Acquisition Manual (GSAM)"
-                base="NoTitle"
-                href="GSAM-b123.dita"
-                props="General Services Administration Acquisition Manual (GSAM)"
-                outputclass="subtopic"
-                xtrf="subtopic"
-                audience="GSAM_b123"
-                xtrc="GSAM_b123.html"/>
+      <topicref
+navtitle="General Services Administration Acquisition Regulation (GSAR)"
+base="NoTitle"
+href="GSAM-b123.dita"
+props="General Services Administration Acquisition Regulation (GSAR)"
+outputclass="subtopic"
+xtrf="subtopic"
+audience="GSAM_b123"
+xtrc="GSAM_b123.html"/>
    </topicref>
    <topicref navtitle="Subchapter A - General"
              base="NoTitle"

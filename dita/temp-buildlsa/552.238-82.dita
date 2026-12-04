@@ -6,24 +6,24 @@
    <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_238_82">
-      <title class="- topic/title " xtrc="GSAR">
+      <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-82</ph> Modifications (Federal Supply Schedules).</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " audience="GSAR" id="VcsOqi">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="VcsOqi">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref base="KOSVKQYR"
                      class="- topic/xref "
                      href="538.273.dita#GSAM_538_273"
                      outputclass="fm:ParaNumOnly">538.273</xref>
             </ph>(d)(6), insert
 the following clause:</p>
-         <p audience="GSAR"
+         <p
             class="- topic/p "
             id="vJaOCN"
             outputclass="Ctr_SmCaps"> Modifications (Federal Supply
 Schedules) (JAN 2022) </p>
          <ol class="- topic/ol " id="d878e19">
-            <li audience="GSAR" class="- topic/li " id="PxDwHK">
-               <p class="- topic/p " audience="GSAR" id="d870e23">
+            <li class="- topic/li " id="PxDwHK">
+               <p class="- topic/p " id="d870e23">
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">General</i>.
 The Contractor may request a contract modification by submitting
@@ -32,60 +32,60 @@ in paragraph (d) of this clause. At a minimum, every request shall
 describe the proposed change(s) and provide the rationale for the
 requested change(s).</p>
             </li>
-            <li audience="GSAR" class="- topic/li " id="WBCHFR" props="Runin">
-               <p class="- topic/p " audience="GSAR" id="d870e40">
+            <li class="- topic/li " id="WBCHFR" props="Runin">
+               <p class="- topic/p " id="d870e40">
                   <ph class="- topic/ph " props="autonumber">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Types
 of modifications</i>—</p>
                <ol class="- topic/ol ">
-                  <li audience="GSAR" class="- topic/li " id="xRhPky">
-                     <p class="- topic/p " audience="GSAR" id="id195AE098005">
+                  <li class="- topic/li " id="xRhPky">
+                     <p class="- topic/p " id="id195AE098005">
                         <ph class="- topic/ph " props="autonumber">(1)</ph>Additional
 items/additional SINs. When requesting additions, the following
 information must be submitted:</p>
                      <ol class="- topic/ol ">
-                        <li audience="GSAR" class="- topic/li " id="JCvmeU">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0AI0F1">
+                        <li class="- topic/li " id="JCvmeU">
+                           <p class="- topic/p " id="id195AE0AI0F1">
                               <ph class="- topic/ph " props="autonumber">(i)</ph>
                               <i class="+ topic/ph hi-d/i ">Information
 requested in paragraphs</i> (1) and (2) of the Commercial Sales
 Practice Format to add SINs.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="UMQaMO">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B07WT">
+                        <li class="- topic/li " id="UMQaMO">
+                           <p class="- topic/p " id="id195AE0B07WT">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph>Discount
 information for the new item(s) or new SIN(s). Specifically, submit
 the information requested in paragraphs 3 through 5 of the Commercial
 Sales Practice Format. If this information is the same as the initial
 award, a statement to that effect may be submitted instead.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="uTQGkt">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B08BJ">
+                        <li class="- topic/li " id="uTQGkt">
+                           <p class="- topic/p " id="id195AE0B08BJ">
                               <ph class="- topic/ph " props="autonumber">(iii)</ph>Information
 about the new item(s) or the item(s) under the new SIN(s) must be
 submitted in accordance with the request for proposal.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="OWdKOk">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B09J9">
+                        <li class="- topic/li " id="OWdKOk">
+                           <p class="- topic/p " id="id195AE0B09J9">
                               <ph class="- topic/ph " props="autonumber">(iv)</ph>Delivery
 time(s) for the new item(s) or the item(s) under the new SIN(s)
 must be submitted in accordance with the request for proposal.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="XnZvIa">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B0A1O">
+                        <li class="- topic/li " id="XnZvIa">
+                           <p class="- topic/p " id="id195AE0B0A1O">
                               <ph class="- topic/ph " props="autonumber">(v)</ph>Production
 point(s) for the new item(s) or the item(s) under the new SIN(s)
 must be submitted if required by FAR 52.215-6, Place of Performance.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="TkXiOs">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B0BTM">
+                        <li class="- topic/li " id="TkXiOs">
+                           <p class="- topic/p " id="id195AE0B0BTM">
                               <ph class="- topic/ph " props="autonumber">(vi)</ph>Hazardous
 Material information (if applicable) must be submitted as required
 by FAR 52.223-3 (Alternate I), Hazardous Material Identification
 and Material Safety Data.</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li " id="mCpppJ">
-                           <p class="- topic/p " audience="GSAR" id="id195AE0B0C1O">
+                        <li class="- topic/li " id="mCpppJ">
+                           <p class="- topic/p " id="id195AE0B0C1O">
                               <ph class="- topic/ph " props="autonumber">(vii)</ph>Any information
 requested by FAR 52.212-3(f), Offeror Representations and Certifications-Commercial Products and Commercial
 Services, that may be necessary to assure compliance with FAR
@@ -93,8 +93,8 @@ Services, that may be necessary to assure compliance with FAR
                         </li>
                      </ol>
                   </li>
-                  <li audience="GSAR" class="- topic/li " id="yzNIJC">
-                     <p class="- topic/p " audience="GSAR" id="id195AE0F0FB2">
+                  <li class="- topic/li " id="yzNIJC">
+                     <p class="- topic/p " id="id195AE0F0FB2">
                         <ph class="- topic/ph " props="autonumber">(2)</ph>
                         <i class="+ topic/ph hi-d/i ">Deletions</i>.
 The Contractors shall provide an explanation for the deletion. The
@@ -103,8 +103,8 @@ the same item or a substantially equal item at a higher price during
 the same contract period, if the contracting officer finds the higher
 price to be unreasonable when compared with the deleted item.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li " id="bbhNMK">
-                     <p class="- topic/p " audience="GSAR" id="id195AE0FD0I2">
+                  <li class="- topic/li " id="bbhNMK">
+                     <p class="- topic/p " id="id195AE0FD0I2">
                         <ph class="- topic/ph " props="autonumber">(3)</ph>
                         <i class="+ topic/ph hi-d/i ">Price
 reduction</i>. The Contractor shall indicate whether the price reduction
@@ -122,8 +122,8 @@ conditions of the price reduction.</p>
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li " id="AExUIm">
-               <p class="- topic/p " audience="GSAR" id="d870e49">
+            <li class="- topic/li " id="AExUIm">
+               <p class="- topic/p " id="d870e49">
                   <ph class="- topic/ph " props="autonumber">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Effective dates</i>. The effective
 date of any modification is the date specified in the modification,
@@ -132,8 +132,8 @@ except as otherwise provided in the Price Reductions clause at <xref base="i1874
                         href="552.238-81.dita#GSAM_552_238_81"
                         outputclass="fm:ParaNumOnly">552.238-81</xref>.</p>
             </li>
-            <li audience="GSAR" class="- topic/li " id="JsWmIT">
-               <p class="- topic/p " audience="GSAR" id="d870e58">
+            <li class="- topic/li " id="JsWmIT">
+               <p class="- topic/p " id="d870e58">
                   <ph class="- topic/ph " props="autonumber">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Electronic file updates</i>.
 The Contractor shall update electronic file submissions to reflect
@@ -149,14 +149,14 @@ Officer as set forth in the Price Reductions clause at <xref base="i1874127"
                         outputclass="fm:ParaNumOnly">552.238-81</xref>.</p>
             </li>
          </ol>
-         <p audience="GSAR"
+         <p
             class="- topic/p "
             id="tFIncT"
             outputclass="Endofclause">(End
 of clause)</p>
          <section class="- topic/section " outputclass="Alternate"><?FM MARKER [Alt] Start?>
             <p class="- topic/p "
-               audience="GSAR"
+              
                outputclass="NoIndent"
                id="d514e116">
                <i class="+ topic/ph hi-d/i ">Alternate I</i> (Mar 2020). As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
@@ -166,7 +166,7 @@ of clause)</p>
                         outputclass="fm:ParaNumOnly">538.273</xref>
                </ph>(d)(6)(i), add the following
 paragraph (e) to the basic clause:</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List1">(e) Electronic submission of modification requests is mandatory via eMod (<xref class="- topic/xref "
+            <p class="- topic/p " outputclass="List1">(e) Electronic submission of modification requests is mandatory via eMod (<xref class="- topic/xref "
                      format="html"
                      href="http://eOffer.gsa.gov"
                      scope="external">http://eOffer.gsa.gov</xref>), unless otherwise stated in the electronic submission standards and requirements at the Vendor Support Center website (<xref class="- topic/xref "
@@ -177,7 +177,7 @@ paragraph (e) to the basic clause:</p>
          </section>
          <section class="- topic/section " outputclass="Alternate"><?FM MARKER [Alt] Start?>
             <p class="- topic/p "
-               audience="GSAR"
+              
                outputclass="NoIndent"
                id="d514e135">
                <i class="+ topic/ph hi-d/i ">Alternate II</i> (May 2019). As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
@@ -187,16 +187,16 @@ paragraph (e) to the basic clause:</p>
                         outputclass="fm:ParaNumOnly">538.273</xref>
                </ph>(d)(6)(ii), substitute the
 following paragraph (b) for paragraph (b) of the basic clause:</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List1">(b) <i class="+ topic/ph hi-d/i ">Types of Modifications</i>.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List2">(1) Additional items/additional SINs. When requesting additions, the Contractor must submit the following information:</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List3">(i) Information about the new item(s) or the item(s) under the new SIN(s) must be submitted in accordance with the instructions in the solicitation.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List3">(ii) Delivery time(s) for the new item(s) or the item(s) under the new SIN(s) must be submitted in accordance with the request for proposal.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List3">(iii) Production point(s) for the new item(s) or the item(s) under the new SIN(s) must be submitted if required by FAR 52.215-6, Place of Performance.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List3">(iv) Hazardous Material information (if applicable) must be
+            <p class="- topic/p " outputclass="List1">(b) <i class="+ topic/ph hi-d/i ">Types of Modifications</i>.</p>
+            <p class="- topic/p " outputclass="List2">(1) Additional items/additional SINs. When requesting additions, the Contractor must submit the following information:</p>
+            <p class="- topic/p " outputclass="List3">(i) Information about the new item(s) or the item(s) under the new SIN(s) must be submitted in accordance with the instructions in the solicitation.</p>
+            <p class="- topic/p " outputclass="List3">(ii) Delivery time(s) for the new item(s) or the item(s) under the new SIN(s) must be submitted in accordance with the request for proposal.</p>
+            <p class="- topic/p " outputclass="List3">(iii) Production point(s) for the new item(s) or the item(s) under the new SIN(s) must be submitted if required by FAR 52.215-6, Place of Performance.</p>
+            <p class="- topic/p " outputclass="List3">(iv) Hazardous Material information (if applicable) must be
 submitted as required by FAR 52.223-3 (Alternate I), Hazardous Material
 Identification and Material Safety Data.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List3">(v) Any information requested by FAR 52.212-3(f), Offeror Representations and Certifications-Commercial Products or Services, that may be necessary to assure compliance with FAR 52.225-1, Buy American Act-Balance of Payments Programs-Supplies.</p>
-            <p audience="GSAR" class="- topic/p " outputclass="List2">(2) Deletions. The Contractor must provide an explanation for the deletion. The Government reserves the right to reject any subsequent offer of the same item or a substantially equal item at a higher price during the same contract period, if the Contracting Officer determines that the higher price is unreasonable compared to the price of the deleted item.</p>
+            <p class="- topic/p " outputclass="List3">(v) Any information requested by FAR 52.212-3(f), Offeror Representations and Certifications-Commercial Products or Services, that may be necessary to assure compliance with FAR 52.225-1, Buy American Act-Balance of Payments Programs-Supplies.</p>
+            <p class="- topic/p " outputclass="List2">(2) Deletions. The Contractor must provide an explanation for the deletion. The Government reserves the right to reject any subsequent offer of the same item or a substantially equal item at a higher price during the same contract period, if the Contracting Officer determines that the higher price is unreasonable compared to the price of the deleted item.</p>
             <?FM MARKER [Alt] End?>
          </section>
       </conbody>

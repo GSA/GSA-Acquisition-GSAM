@@ -2,23 +2,23 @@
 <!DOCTYPE dita
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita>
-   <concept audience="GSAR"
+   <concept
             id="GSAM_552_238_88"
             class="- topic/topic concept/concept ">
-      <title class="- topic/title " xtrc="GSAR">
+      <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-88</ph> GSA Advantage!®.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p audience="GSAR" class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
+         <p class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
                <xref base="KOSVKQYR"
                      href="538.273.dita#GSAM_538_273"
                      outputclass="fm:ParaNumOnly"
                      class="- topic/xref ">538.273</xref> 
             </ph>(d)(12)
 insert the following clause:</p>
-         <p audience="GSAR" outputclass="Ctr_SmCaps" class="- topic/p ">GSA Advantage!® (JUL 2024)</p>
+         <p outputclass="Ctr_SmCaps" class="- topic/p ">GSA Advantage!® (JUL 2024)</p>
          <ol class="- topic/ol ">
-            <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p ">
+            <li class="- topic/li ">
+					          <p class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(a)</ph>
                    The Contractor
 shall participate in the GSA Advantage!® online shopping service.
@@ -28,8 +28,8 @@ are contained in clause <xref base="id195GEJ040NT"
                         outputclass="fm:ParaNumOnly"
                         class="- topic/xref ">552.238-103</xref>, Electronic Commerce.</p>
 				        </li>
-            <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p ">
+            <li class="- topic/li ">
+					          <p class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(b)</ph>
                    The Contractor
 shall refer to contract clauses <xref base="i1874019"
@@ -56,7 +56,7 @@ price lists on a common-use electronic medium), and <xref base="id552.238-82"
                </p>
             </li>
          </ol>
-         <p audience="GSAR" outputclass="Endofclause" class="- topic/p ">(End of clause)</p>
+         <p outputclass="Endofclause" class="- topic/p ">(End of clause)</p>
       </conbody>
    </concept>
 </dita>

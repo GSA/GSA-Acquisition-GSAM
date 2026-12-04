@@ -4,30 +4,30 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-   <concept audience="GSAR"
+   <concept
             class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_246_71">
-      <title class="- topic/title " xtrc="GSAR">
+      <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.246-71</ph> Source Inspection by Government.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " audience="GSAR" id="d564e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="d564e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref class="- topic/xref "
                      href="546.302-71.dita#GSAM_546_302_71"
                      outputclass="fm:ParaNumOnly">546.302-71</xref>
             </ph>,
 insert the following clause:</p>
-         <p audience="GSAR" class="- topic/p " outputclass="Ctr_SmCaps"> Source Inspection by Government
+         <p class="- topic/p " outputclass="Ctr_SmCaps"> Source Inspection by Government
 (JUN 2009) </p>
          <ol class="- topic/ol " id="d889e21">
-            <li audience="GSAR" class="- topic/li ">
-               <p class="- topic/p " audience="GSAR" id="d881e26">
+            <li class="- topic/li ">
+               <p class="- topic/p " id="d881e26">
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection
 by Government personnel</i>.</p>
                <ol class="- topic/ol " id="d889e34">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e39">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e39">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> Supplies to be furnished
 under this contract will be inspected at source by the Government
 before shipment from the manufacturing plant or other facility designated
@@ -45,8 +45,8 @@ Samples from a rejected lot will be returned to the Contractor or
 disposed of in a time and manner agreeable to both the Contractor
 and the Government.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e48">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e48">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> Government inspection
 responsibility will be assigned to the GSA quality assurance office
 which has jurisdiction over the State in which the Contractor’s
@@ -59,8 +59,8 @@ and shipment is authorized by the Government.</p>
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li ">
-               <p class="- topic/p " audience="GSAR" id="d881e59">
+            <li class="- topic/li ">
+               <p class="- topic/p " id="d881e59">
                   <ph class="- topic/ph " props="autonumber">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection and receiving
 reports</i>. For each shipment, the Contractor shall be responsible
@@ -72,14 +72,14 @@ to GSA or other civilian agencies. When required, the Contractor
 will be furnished a supply of GSA Form 308 and/or DD Form 250, and
 complete instructions for their preparation and distribution.</p>
             </li>
-            <li audience="GSAR" class="- topic/li " props="Runin">
-               <p class="- topic/p " audience="GSAR" id="d881e71">
+            <li class="- topic/li " props="Runin">
+               <p class="- topic/p " id="d881e71">
                   <ph class="- topic/ph " props="autonumber">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection
 facilities</i>.</p>
                <ol class="- topic/ol " id="d889e79">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e84">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e84">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> The
 inspection system required to be maintained by the Contractor in
 accordance with FAR 52.246-2, Inspection of Supplies—Fixed Price,
@@ -91,16 +91,16 @@ shipment. The Government reserves the right to evaluate the acceptability
 and effectiveness of the Contractor’s inspection system before award
 and periodically during the contract period.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e93">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e93">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> Offerors are required
 to specify, in the spaces provided elsewhere in the solicitation,
 the name and address of each manufacturing plant or other facility
 where supplies will be available for inspection, indicating the
 item number(s) to which each applies.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e102">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e102">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> The Contractor shall
 deliver the items specified in this contract from a plant or warehouse
 located within the United States (including Puerto Rico and the
@@ -112,67 +112,67 @@ to perform the required inspections and tests.</p>
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li " props="Runin">
-               <p class="- topic/p " audience="GSAR" id="d881e113">
+            <li class="- topic/li " props="Runin">
+               <p class="- topic/p " id="d881e113">
                   <ph class="- topic/ph " props="autonumber">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Availability
 of records</i>.</p>
                <ol class="- topic/ol " id="d889e121">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e126">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e126">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> In
 addition to any other requirement of this contract, the Contractor
 shall maintain records showing the following information for each
 order received under the contract:</p>
                      <ol class="- topic/ol " id="d889e131">
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e136">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e136">
                               <ph class="- topic/ph " props="autonumber">(i)</ph> Order number;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e145">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e145">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph> Date order received
 by the Contractor;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e154">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e154">
                               <ph class="- topic/ph " props="autonumber">(iii)</ph> Quantity ordered;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e163">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e163">
                               <ph class="- topic/ph " props="autonumber">(iv)</ph> Date scheduled into
 production;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e172">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e172">
                               <ph class="- topic/ph " props="autonumber">(v)</ph> Batch or lot number,
 if applicable;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e182">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e182">
                               <ph class="- topic/ph " props="autonumber">(vi)</ph> Date inspected and/or
 tested;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e191">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e191">
                               <ph class="- topic/ph " props="autonumber">(vii)</ph> Date available for
 shipment;</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e200">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e200">
                               <ph class="- topic/ph " props="autonumber">(viii)</ph> Date shipped or date
 service completed; and</p>
                         </li>
-                        <li audience="GSAR" class="- topic/li ">
-                           <p class="- topic/p " audience="GSAR" id="d881e209">
+                        <li class="- topic/li ">
+                           <p class="- topic/p " id="d881e209">
                               <ph class="- topic/ph " props="autonumber">(ix)</ph> National Stock Number
 (NSN), or if none is provided in the contract, the applicable item
 number or other contractual identification.</p>
                         </li>
                      </ol>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e220">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e220">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> These records should
 be maintained at the point of source inspection and shall be available
 to the Contracting Officer, or an authorized representative, for
@@ -182,8 +182,8 @@ period expires first.</p>
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li ">
-               <p class="- topic/p " audience="GSAR" id="d881e231">
+            <li class="- topic/li ">
+               <p class="- topic/p " id="d881e231">
                   <ph class="- topic/ph " props="autonumber">(e)</ph>
                   <i class="+ topic/ph hi-d/i ">Additional cost
 for inspection and testing</i>. The Contractor will be charged for
@@ -211,8 +211,8 @@ any agency other than GSA, the charges indicated above may be used,
 or the agency may assess the actual cost of performing the inspection
 and testing.</p>
             </li>
-            <li audience="GSAR" class="- topic/li ">
-               <p class="- topic/p " audience="GSAR" id="d881e244">
+            <li class="- topic/li ">
+               <p class="- topic/p " id="d881e244">
                   <ph class="- topic/ph " props="autonumber">(f)</ph>
                   <i class="+ topic/ph hi-d/i ">Responsibility for
 rejected supplies</i>. When the Contractor fails to remove or provide
@@ -223,21 +223,21 @@ such measures as are expedient to avoid unnecessary loss to the
 Contractor. In addition to the remedies provided in FAR 52.246-2,
 supplies may be—</p>
                <ol class="- topic/ol " id="d889e252">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e257">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e257">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> Stored
 for the Contractor’s account;</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e266">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e266">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> Reshipped to the Contractor
 at its expense (any additional expense incurred by the Government
 or the freight carrier caused by the refusal of the Contractor to
 accept their return also shall be for the Contractor’s account);
 or</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d881e275">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d881e275">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> Sold to the highest
 bidder on the open market and the proceeds applied against the accumulated
 storage and other costs, including the cost of the sale.</p>
@@ -245,10 +245,10 @@ storage and other costs, including the cost of the sale.</p>
                </ol>
             </li>
          </ol>
-         <p audience="GSAR" class="- topic/p " outputclass="Ital">*The rates to be inserted
+         <p class="- topic/p " outputclass="Ital">*The rates to be inserted
 are established by the Commissioner of the Federal Acquisition Service
 or a designee.</p>
-         <p audience="GSAR" class="- topic/p " outputclass="Endofclause">(End of clause)</p>
+         <p class="- topic/p " outputclass="Endofclause">(End of clause)</p>
       </conbody>
    </concept>
 </dita>

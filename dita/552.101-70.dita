@@ -5,21 +5,21 @@
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
 	  <concept id="GSAM_552_101_70"
-            audience="GSAR"
+           
             ditaarch:DITAArchVersion="1.2"
             class="- topic/topic concept/concept ">
-		    <title class="- topic/title " id="i2126867" xtrf="GSAR">
+		    <title class="- topic/title " id="i2126867">
          <ph class="- topic/ph " props="autonumber">552.101-70</ph> Using Part 552.</title>
 		    <conbody class="- topic/body  concept/conbody ">
-			      <p id="d752e17" audience="GSAR" class="- topic/p "/>
+			      <p id="d752e17" class="- topic/p "/>
 			      <ol id="d760e13" class="- topic/ol ">
-				        <li id="dExTOH" props="Runin" audience="GSAR" class="- topic/li ">
-					          <p id="d752e29" audience="GSAR" class="- topic/p ">
+				        <li id="dExTOH" props="Runin" class="- topic/li ">
+					          <p id="d752e29" class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">Numbering</i>.</p>
 					          <ol id="d760e38" class="- topic/ol ">
-						            <li id="WAHgtr" audience="GSAR" class="- topic/li ">
-							              <p id="d752e42" audience="GSAR" class="- topic/p ">
+						            <li id="WAHgtr" class="- topic/li ">
+							              <p id="d752e42" class="- topic/p ">
                         <ph props="autonumber" class="- topic/ph ">(1)</ph>GSAR provisions
 or clauses which are “substantially” the same as a FAR provision
 or clause ( <i class="+ topic/ph hi-d/i ">e.g.</i>, <xref href="552.232-1.dita#GSAM_552_232_1"
@@ -27,21 +27,21 @@ or clause ( <i class="+ topic/ph hi-d/i ">e.g.</i>, <xref href="552.232-1.dita#G
                               class="- topic/xref ">552.232-1</xref>, Payments) are
 identified as follows:</p>
 							              <ol id="d760e48" class="- topic/ol ">
-								                <li id="TogZSZ" audience="GSAR" class="- topic/li ">
-									                  <p id="d752e52" audience="GSAR" class="- topic/p ">
+								                <li id="TogZSZ" class="- topic/li ">
+									                  <p id="d752e52" class="- topic/p ">
                               <ph props="autonumber" class="- topic/ph ">(i)</ph>The provision or clause has the
 same title as the FAR provision or clause.</p>
 								                </li>
-								                <li id="qsLtBf" audience="GSAR" class="- topic/li ">
-									                  <p id="d752e61" audience="GSAR" class="- topic/p ">
+								                <li id="qsLtBf" class="- topic/li ">
+									                  <p id="d752e61" class="- topic/p ">
                               <ph props="autonumber" class="- topic/ph ">(ii)</ph>The provision or clause has the
 same number as the FAR provision or clause, except the number is
 preceded by the number “5”.</p>
 								                </li>
 							              </ol>
 						            </li>
-						            <li id="WtNfGl" audience="GSAR" class="- topic/li ">
-							              <p id="d752e81" audience="GSAR" class="- topic/p ">
+						            <li id="WtNfGl" class="- topic/li ">
+							              <p id="d752e81" class="- topic/p ">
                         <ph props="autonumber" class="- topic/ph ">(2)</ph>GSA prescribed provisions and clauses
 ( <i class="+ topic/ph hi-d/i ">e.g.</i>, <xref href="552.232-72.dita#GSAM_552_232_72"
                               outputclass="fm:ParaNumOnly"
@@ -49,13 +49,13 @@ preceded by the number “5”.</p>
 Under Building Services Contracts) are numbered in the same manner
 as the FAR, except that—</p>
 							              <ol id="d760e87" class="- topic/ol ">
-								                <li id="FNQOKT" audience="GSAR" class="- topic/li ">
-									                  <p id="d752e91" audience="GSAR" class="- topic/p ">
+								                <li id="FNQOKT" class="- topic/li ">
+									                  <p id="d752e91" class="- topic/p ">
                               <ph props="autonumber" class="- topic/ph ">(i)</ph>The number is preceded by the number
 “5”, and</p>
 								                </li>
-								                <li id="QypiPF" audience="GSAR" class="- topic/li ">
-									                  <p id="d752e100" audience="GSAR" class="- topic/p ">
+								                <li id="QypiPF" class="- topic/li ">
+									                  <p id="d752e100" class="- topic/p ">
                               <ph props="autonumber" class="- topic/ph ">(ii)</ph>The sequential number at the end
 of the number of the provision or clause is “70” or a higher number.</p>
 								                </li>
@@ -64,7 +64,7 @@ of the number of the provision or clause is “70” or a higher number.</p>
 					          </ol>
 				        </li>
 				        <li id="XOPWGD" class="- topic/li ">
-					          <p id="d752e131" audience="GSAR" class="- topic/p ">
+					          <p id="d752e131" class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Prescriptions</i>. Each provision
 or clause in <xref href="Subpart_552.2.dita#GSAM_Subpart_552_2"
@@ -77,7 +77,7 @@ the provision or clause and its alternates, if any. The provision
 or clause may be referred to in other GSAM locations.</p>
 				        </li>
 				        <li id="i1877506" class="- topic/li ">
-					          <p id="d752e182" audience="GSAR" class="- topic/p ">
+					          <p id="d752e182" class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Introductory text</i>. Within <xref href="Subpart_552.2.dita#GSAM_Subpart_552_2"
                         outputclass="fm:Subpart"
@@ -86,7 +86,7 @@ the introductory text of each provision or clause includes a cross-reference to
 the location in the GSAR that prescribes its use.</p>
 				        </li>
 				        <li id="chzgw8ss" class="- topic/li ">
-					          <p id="xg498bos" audience="GSAR" class="- topic/p ">
+					          <p id="xg498bos" class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Dates</i>. Since they are subject
 to revision from time to time, all GSAR provisions, clauses, and
