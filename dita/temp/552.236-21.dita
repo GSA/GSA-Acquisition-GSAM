@@ -4,8 +4,7 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-	  <concept
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_236_21">
 		    <title class="- topic/title ">
@@ -74,10 +73,7 @@
 				        <p class="- topic/p " outputclass="List1">(h) For the purposes of this clause, specifications and drawings refer only to those included among the contract documents, and not to those produced by the Contractor pursuant to its responsibilities under the contract.</p>
 							     <?FM MARKER [Alt] End?>
 							     <?FM MARKER [Alt] Start?>
-				        <p
-               class="- topic/p "
-               id="id201IA0620QZ"
-               outputclass="NoIndent"> 
+				        <p class="- topic/p " id="id201IA0620QZ" outputclass="NoIndent"> 
                <i>Alternate II</i> 
                <ph outputclass="SmCaps">(Jan 2020)</ph>. As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
                   <xref base="id1941F0E0HR9"
@@ -85,10 +81,7 @@
                         href="536.521.dita#GSAM_536_521"
                         outputclass="fm:ParaNumOnly">536.521</xref> 
                </ph>(b), add the following paragraph to the basic clause:</p>
-				        <p
-               class="- topic/p "
-               id="id201IA0809CM"
-               outputclass="List1">(h) For the purposes of this clause, specifications and drawings refer only to the construction documents, meaning the 100 percent complete specifications and construction drawings developed during the design phase.</p>
+				        <p class="- topic/p " id="id201IA0809CM" outputclass="List1">(h) For the purposes of this clause, specifications and drawings refer only to the construction documents, meaning the 100 percent complete specifications and construction drawings developed during the design phase.</p>
                         <?FM MARKER [Alt] End?>
 			      </section>
 		    </conbody>

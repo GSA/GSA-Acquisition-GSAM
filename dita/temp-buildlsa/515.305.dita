@@ -5,7 +5,6 @@
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
    <concept id="GSAM_515_305"
-           
             ditaarch:DITAArchVersion="1.2"
             class="- topic/topic concept/concept ">
       <title class="- topic/title " id="i2127431">
@@ -22,28 +21,28 @@
                   <ph props="autonumber" class="- topic/ph ">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Actions before releasing proposal.</i> Before releasing any proposal to an evaluator you must take all the following actions:<ol class="- topic/ol ">
                      <li class="- topic/li ">
-                        <p class="- topic/p " id="d138e25">
+                        <p class="- topic/p " id="d148e25">
                            <ph props="autonumber" class="- topic/ph ">(1)</ph>Obtain the signed original “Conflict of Interest Acknowledgment and Nondisclosure Agreement” from each Government and nongovernment individual serving as an evaluator. Use the Acknowledgment/Agreement in Figure 515.3-1.</p>
                         <ol class="- topic/ol ">
                            <li class="- topic/li ">
-                              <p class="- topic/p " id="d138e31">
+                              <p class="- topic/p " id="d148e31">
                                  <ph props="autonumber" class="- topic/ph ">(i)</ph>For employees of other Executive agencies, replace the reference in paragraph (c) of the Acknowledgement/Agreement to GSA's supplemental standards with a reference to the applicable agency.</p>
                            </li>
                            <li class="- topic/li ">
-                              <p class="- topic/p " id="d138e36">
+                              <p class="- topic/p " id="d148e36">
                                  <ph props="autonumber" class="- topic/ph ">(ii)</ph>for nongovernment evaluators, substitute paragraph (c) of the Acknowledgement/Agreement with the following language and delete paragraph (h):</p>
                            </li>
                         </ol>
                      </li>
                      <li class="- topic/li ">
-                        <p class="- topic/p " id="d138e41">
+                        <p class="- topic/p " id="d148e41">
                            <ph props="autonumber" class="- topic/ph ">(2)</ph>Attach to each proposal a cover page bearing the following notice:</p>
-                        <p class="- topic/p " id="d138e45">Government Notice for Handling Proposals</p>
-                        <p class="- topic/p " id="d138e47">To anyone receiving this proposal or proposal abstract:</p>
-                        <p class="- topic/p " id="d138e49">(1) This proposal must be used and disclosed for evaluation purposes only.</p>
-                        <p class="- topic/p " id="d138e51">(2) You must apply a copy of this Government notice to any reproduction or abstract of this proposal.</p>
-                        <p class="- topic/p " id="d138e53">(3) You must comply strictly with any authorized restrictive notices which the submitter places on this proposal.</p>
-                        <p class="- topic/p " id="d138e55">(4) You must not disclose this proposal outside the Government for evaluation purposes except to the extent authorized by, and in accordance with, the procedures in 48 CFR 515.305-71.</p>
+                        <p class="- topic/p " id="d148e45">Government Notice for Handling Proposals</p>
+                        <p class="- topic/p " id="d148e47">To anyone receiving this proposal or proposal abstract:</p>
+                        <p class="- topic/p " id="d148e49">(1) This proposal must be used and disclosed for evaluation purposes only.</p>
+                        <p class="- topic/p " id="d148e51">(2) You must apply a copy of this Government notice to any reproduction or abstract of this proposal.</p>
+                        <p class="- topic/p " id="d148e53">(3) You must comply strictly with any authorized restrictive notices which the submitter places on this proposal.</p>
+                        <p class="- topic/p " id="d148e55">(4) You must not disclose this proposal outside the Government for evaluation purposes except to the extent authorized by, and in accordance with, the procedures in 48 CFR 515.305-71.</p>
                      </li>
                   </ol>
                </p>

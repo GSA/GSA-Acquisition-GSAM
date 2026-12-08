@@ -4,14 +4,13 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-   <concept
-            class="- topic/topic concept/concept "
+   <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_216_71">
       <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.216-71</ph> Economic Price Adjustment—Special Order Program Contracts.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " id="d440e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="d436e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref class="- topic/xref "
                      href="516.203-4.dita#GSAM_516_203_4"
                      outputclass="fm:ParaNumOnly">516.203-4</xref>
@@ -57,7 +56,7 @@
          </ol>
          <p class="- topic/p " outputclass="Endofclause">(End of clause)</p>
          <section class="- topic/section " outputclass="Alternate"><?FM MARKER [Alt] Start?>
-            <p class="- topic/p " id="d440e67">
+            <p class="- topic/p " id="d436e67">
                <i class="+ topic/ph hi-d/i ">Alternate I </i>
                <ph outputclass="SmCaps">(Aug 2010)</ph>. As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                   <xref class="- topic/xref "
@@ -83,7 +82,7 @@
             <p class="- topic/p " id="d804e141">(f) Price adjustments shall be effected by execution of a contract modification by the Government indicating the most recent updated index and percent of change and shall apply to delivery orders placed on or after the first day of the option period.</p>
             <?FM MARKER [Alt] End?>
             <?FM MARKER [Alt] Start?>
-            <p class="- topic/p " id="d440e97">
+            <p class="- topic/p " id="d436e97">
                <i class="+ topic/ph hi-d/i ">Alternate II </i>
                <ph outputclass="SmCaps">(Aug 2010)</ph>. As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                   <xref class="- topic/xref "

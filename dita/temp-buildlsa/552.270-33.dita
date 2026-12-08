@@ -3,14 +3,13 @@
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2">
-   <concept
-            class="- topic/topic concept/concept "
+   <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_270_33">
       <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.270-33</ph> Foreign Ownership and Financing Representation for High-Security Leased Space.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " id="d604e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="d600e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref class="- topic/xref "
                      href="570.703.dita#GSAM_570_703"
                      outputclass="fm:ParaNumOnly">570.703</xref>
@@ -25,11 +24,11 @@ and Financing Representation for High-Security Leased Space (Jun
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">Definitions.</i> As
 used in this clause–</p>
-               <p class="- topic/p " id="d604e24">“Financing” means the process of raising
+               <p class="- topic/p " id="d600e24">“Financing” means the process of raising
 or providing funds through debt or equity for purposes of meeting
 the requirements of the Lease, including, but not limited to, acquisition,
 maintenance, and construction of, or improvements to, the Property.</p>
-               <p class="- topic/p " id="d604e26">“Foreign
+               <p class="- topic/p " id="d600e26">“Foreign
 entity” means a:</p>
                <p class="- topic/p " id="id216TGI0105Z" outputclass="List3">(i) Corporation,
 company, business association, partnership, society, trust, or any
@@ -39,7 +38,7 @@ States or a state, local government, tribe, or territory within
 the United States; or</p>
                <p class="- topic/p " id="id216TH0D0JHS" outputclass="List3">(ii) Government
 or governmental instrumentality that is not the United States Government.</p>
-               <p class="- topic/p " id="d604e32">“Foreign
+               <p class="- topic/p " id="d600e32">“Foreign
 person” means an individual who is not:</p>
                <p class="- topic/p " id="id216T80X30UI" outputclass="List3">(i) a United States citizen;
 or</p>

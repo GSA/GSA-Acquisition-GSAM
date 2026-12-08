@@ -4,8 +4,7 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-	  <concept
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_236_15">
 		    <title class="- topic/title ">
@@ -157,46 +156,16 @@
                         href="536.515.dita#GSAM_536_515"
                         outputclass="fm:ParaNumOnly">536.515</xref> 
                </ph>(c), substitute the following paragraphs (c), (e), (h), and (i) for paragraphs (c), (e), (h), and (i) of the basic clause:</p>
-				        <p
-               class="- topic/p "
-               id="id201I9M0703S"
-               outputclass="List1">(c) <i class="+ topic/ph hi-d/i ">Submission.</i> (1) Within 30 calendar days of contract award, or such other time as may be specified in the contract, the Contractor shall submit the design phase project schedule.</p>
-				        <p
-               class="- topic/p "
-               id="id201I9M0J07Z"
-               outputclass="List2">(2) Within 30 calendar days after establishing the final estimated cost of work, the Contractor shall submit the construction phase project schedule, together with a written narrative describing the major work activities, activities on the critical path, and major constraints underlying the sequence and logic of the project schedule.</p>
-				        <p
-               class="- topic/p "
-               id="id201I9N0405Y"
-               outputclass="List1">(e) <i class="+ topic/ph hi-d/i ">Activities.</i> (1) The design phase project schedule shall depict all activities necessary to complete the design work, including, as applicable, all submittal and submittal review activities, cost reconciliation, and establishing the estimated cost of work for the construction phase.</p>
-				        <p
-               class="- topic/p "
-               id="id201I9N0N0XI"
-               outputclass="List2">(2) The Contractor shall use a critical path method project schedule to plan, coordinate, and perform the construction phase work.</p>
-				        <p
-               class="- topic/p "
-               id="id201IA000O12"
-               outputclass="List2">(3) The construction phase project schedule shall depict all activities necessary to complete the construction work, including, as applicable, all submittal and submittal review activities, all procurement activities, and all field activities, including mobilization, construction, start-up, testing, balancing, commissioning, and punchlist. </p>
-				        <p
-               class="- topic/p "
-               id="id201IA000V41"
-               outputclass="List2">(4) Activities shall be sufficiently detailed and limited in duration to enable proper planning and coordination of the work, effective evaluation of the reasonableness and realism of the project schedule, accurate monitoring of progress, and reliable analysis of schedule impacts.</p>
-				        <p
-               class="- topic/p "
-               id="id201IA0020M5"
-               outputclass="List2">(5) Activity durations shall be based upon reasonable and realistic allocation of the resources required to complete each activity, given physical and logistical constraints on the performance of the work. All logic shall validly reflect physical or logistical constraints on relationships between activities. Except for the first and last activities in the project schedule, each activity shall have at least one predecessor and one successor relationship to form a logically connected network plan from notice to proceed to the contract completion date. </p>
-				        <p
-               class="- topic/p "
-               id="id201IA0108II"
-               outputclass="List1">(h) <i class="+ topic/ph hi-d/i ">Revisions to the schedule.</i> (1) The Contractor should anticipate that the project schedule will be subject to review and may require revision. The Contractor shall devote sufficient resources for meetings, revisions, and resubmissions of the project schedule to address any exceptions taken. The Contractor understands and acknowledges that the purpose of the review and resolution of exceptions is to maximize the usefulness of the project schedule for contract performance.</p>
-				        <p
-               class="- topic/p "
-               id="id201IA010LQH"
-               outputclass="List2">(2) If the Contractor proposes a revision to the project schedule after initial approved submission, the Contractor shall provide in writing a narrative describing the substance of the revision, the rationale for the revision, and the impact of the revision on the projected substantial completion date and the available float for all activities. </p>
-				        <p
-               class="- topic/p "
-               id="id201IA010WUC"
-               outputclass="List1">(i) <i class="+ topic/ph hi-d/i ">Updates.</i> Unless a different period for updates is specified elsewhere, the Contractor shall update the project schedule monthly to reflect actual progress in completing the work, and submit the updated project schedule within 5 working days of the end of each month.</p>
+				        <p class="- topic/p " id="id201I9M0703S" outputclass="List1">(c) <i class="+ topic/ph hi-d/i ">Submission.</i> (1) Within 30 calendar days of contract award, or such other time as may be specified in the contract, the Contractor shall submit the design phase project schedule.</p>
+				        <p class="- topic/p " id="id201I9M0J07Z" outputclass="List2">(2) Within 30 calendar days after establishing the final estimated cost of work, the Contractor shall submit the construction phase project schedule, together with a written narrative describing the major work activities, activities on the critical path, and major constraints underlying the sequence and logic of the project schedule.</p>
+				        <p class="- topic/p " id="id201I9N0405Y" outputclass="List1">(e) <i class="+ topic/ph hi-d/i ">Activities.</i> (1) The design phase project schedule shall depict all activities necessary to complete the design work, including, as applicable, all submittal and submittal review activities, cost reconciliation, and establishing the estimated cost of work for the construction phase.</p>
+				        <p class="- topic/p " id="id201I9N0N0XI" outputclass="List2">(2) The Contractor shall use a critical path method project schedule to plan, coordinate, and perform the construction phase work.</p>
+				        <p class="- topic/p " id="id201IA000O12" outputclass="List2">(3) The construction phase project schedule shall depict all activities necessary to complete the construction work, including, as applicable, all submittal and submittal review activities, all procurement activities, and all field activities, including mobilization, construction, start-up, testing, balancing, commissioning, and punchlist. </p>
+				        <p class="- topic/p " id="id201IA000V41" outputclass="List2">(4) Activities shall be sufficiently detailed and limited in duration to enable proper planning and coordination of the work, effective evaluation of the reasonableness and realism of the project schedule, accurate monitoring of progress, and reliable analysis of schedule impacts.</p>
+				        <p class="- topic/p " id="id201IA0020M5" outputclass="List2">(5) Activity durations shall be based upon reasonable and realistic allocation of the resources required to complete each activity, given physical and logistical constraints on the performance of the work. All logic shall validly reflect physical or logistical constraints on relationships between activities. Except for the first and last activities in the project schedule, each activity shall have at least one predecessor and one successor relationship to form a logically connected network plan from notice to proceed to the contract completion date. </p>
+				        <p class="- topic/p " id="id201IA0108II" outputclass="List1">(h) <i class="+ topic/ph hi-d/i ">Revisions to the schedule.</i> (1) The Contractor should anticipate that the project schedule will be subject to review and may require revision. The Contractor shall devote sufficient resources for meetings, revisions, and resubmissions of the project schedule to address any exceptions taken. The Contractor understands and acknowledges that the purpose of the review and resolution of exceptions is to maximize the usefulness of the project schedule for contract performance.</p>
+				        <p class="- topic/p " id="id201IA010LQH" outputclass="List2">(2) If the Contractor proposes a revision to the project schedule after initial approved submission, the Contractor shall provide in writing a narrative describing the substance of the revision, the rationale for the revision, and the impact of the revision on the projected substantial completion date and the available float for all activities. </p>
+				        <p class="- topic/p " id="id201IA010WUC" outputclass="List1">(i) <i class="+ topic/ph hi-d/i ">Updates.</i> Unless a different period for updates is specified elsewhere, the Contractor shall update the project schedule monthly to reflect actual progress in completing the work, and submit the updated project schedule within 5 working days of the end of each month.</p>
             <?FM MARKER [Alt] End?>
 			      </section>
 		    </conbody>

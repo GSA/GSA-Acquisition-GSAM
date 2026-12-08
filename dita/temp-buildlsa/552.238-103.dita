@@ -4,14 +4,13 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-   <concept
-            class="- topic/topic concept/concept "
+   <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_238_103">
       <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-103</ph> Electronic Commerce.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " id="d535e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="d531e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref base="KOSVKQYR"
                      class="- topic/xref "
                      href="538.273.dita#GSAM_538_273"
@@ -22,7 +21,7 @@ the following clause:</p>
 (May 2019)</p>
          <ol class="- topic/ol ">
             <li class="- topic/li ">
-               <p class="- topic/p " id="d535e18">
+               <p class="- topic/p " id="d531e18">
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">General
 background.</i> The Federal Acquisition Streamlining Act (FASA)
@@ -35,13 +34,13 @@ finance, logistics) into a fully electronic environment and fundamentally
 changes the way organizations operate.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d535e25">
+               <p class="- topic/p " id="d531e25">
                   <ph class="- topic/ph " props="autonumber">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Trading
 partners and Value-Added Networks (VAN's)</i>.</p>
                <ol class="- topic/ol ">
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d535e33">
+                     <p class="- topic/p " id="d531e33">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> Within
 the electronic commerce architecture, electronic documents (<i class="+ topic/ph hi-d/i ">e.g.</i>,
 orders, invoices, etc.) are carried between the Federal Government's
@@ -50,7 +49,7 @@ These transactions are carried by commercial telecommunications
 companies called Value-Added Networks (VAN's).</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d535e41">
+                     <p class="- topic/p " id="d531e41">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> EDI
 can be performed using commercially available hardware, software,
 and telecommunications. The selection of a VAN is a business decision
@@ -62,7 +61,7 @@ a software translation package.</p>
                </ol>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d535e46">
+               <p class="- topic/p " id="d531e46">
                   <ph class="- topic/ph " props="autonumber">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Registration
 instructions.</i> To perform EDI with the Government, Contractors
@@ -77,7 +76,7 @@ Contractors shall follow the instructions on the SAM website regarding
 how to register for EDI.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d535e56">
+               <p class="- topic/p " id="d531e56">
                   <ph class="- topic/ph " props="autonumber">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Implementation
 conventions.</i> All EDI transactions must comply with the Federal
@@ -91,7 +90,7 @@ ICs are available for common business documents such as Purchase Order,
 Price Sales Catalog, Invoice, Request for Quotes, etc.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d535e66">
+               <p class="- topic/p " id="d531e66">
                   <ph class="- topic/ph " props="autonumber">(e)</ph>
                   <i class="+ topic/ph hi-d/i ">Additional
 information.</i> GSA has additional information available for Contractors
@@ -101,13 +100,13 @@ who are interested in using EC/EDI on its website, <xref class="- topic/xref "
                         scope="external">http://www.gsa.gov</xref>.</p>
             </li>
             <li class="- topic/li " props="Runin">
-               <p class="- topic/p " id="d535e76">
+               <p class="- topic/p " id="d531e76">
                   <ph class="- topic/ph " props="autonumber">(f)</ph>
                   <i class="+ topic/ph hi-d/i ">GSA Advantage!®.</i>
                </p>
                <ol class="- topic/ol ">
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d535e83">
+                     <p class="- topic/p " id="d531e83">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> GSA
 Advantage!® uses electronic commerce to receive catalogs, invoices
 and text messages; and to send purchase orders, application advice,
@@ -115,27 +114,27 @@ and functional acknowledgments. GSA Advantage!® enables customers
 to:</p>
                      <ol class="- topic/ol ">
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d535e89">
+                           <p class="- topic/p " id="d531e89">
                               <ph class="- topic/ph " props="autonumber">(i)</ph> Perform database searches
 across all contracts by manufacturer; manufacturer's model/part
 number; Contractor; and generic supply categories.</p>
                         </li>
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d535e94">
+                           <p class="- topic/p " id="d531e94">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph> Generate
 EDI delivery orders to Contractors, generate EDI delivery orders
 from the Federal Supply Service to Contractors, or download files
 to create their own delivery orders.</p>
                         </li>
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d535e99">
+                           <p class="- topic/p " id="d531e99">
                               <ph class="- topic/ph " props="autonumber">(iii)</ph> Use
 the credit card.</p>
                         </li>
                      </ol>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d535e104">
+                     <p class="- topic/p " id="d531e104">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> GSA
 Advantage!® may be accessed via the GSA Home Page. The Internet
 address is: <xref class="- topic/xref "

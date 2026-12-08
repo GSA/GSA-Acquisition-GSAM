@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE dita
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
-<dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"><CoverTitle id="GSAM_b123" class="- topic/topic "><CTitle class="- topic/title ">General Services Administration Acquisition Regulation (GSAR)</CTitle><CBody class="- topic/body ">
+<dita>
+   <CoverTitle id="GSAM_b123" class="- topic/topic ">
+      <CTitle class="- topic/title ">General Services Administration Acquisition Regulation (GSAR)</CTitle>
+      <CBody class="- topic/body ">
          <CoverIssued class="- topic/p "/>
          <CoverTitle48 class="- topic/p ">U.S. GENERAL SERVICES ADMINISTRATION (GSA) Office of Acquisition Policy (OAP)</CoverTitle48>
-      </CBody></CoverTitle></dita>
+      </CBody>
+   </CoverTitle>
+</dita>

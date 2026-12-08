@@ -4,8 +4,7 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.3"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-	  <concept
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.3"
             id="GSAM_552_270_31">
 		    <title class="- topic/title ">
@@ -16,10 +15,7 @@
                      href="570.703.dita#GSAM_570_703"
                      outputclass="fm:ParaNumOnly">570.703</xref> 
             </ph> insert the following clause:</p>
-			      <p
-            class="- topic/p "
-            id="TTqZmr"
-            outputclass="Ctr_SmCaps">Prompt Payment (Jun 2011)</p>
+			      <p class="- topic/p " id="TTqZmr" outputclass="Ctr_SmCaps">Prompt Payment (Jun 2011)</p>
 			      <p class="- topic/p " id="UXjEIJ">The Government will make payments under the terms and conditions specified in this clause. Payment shall be considered as being made on the day a check is dated or an electronic funds transfer is made. All days referred to in this clause are calendar days, unless otherwise specified.</p>
 			      <ol class="- topic/ol " id="d925e25">
 				        <li class="- topic/li " id="CfVKiZ" props="Runin">
@@ -160,10 +156,7 @@
 					          </ol>
 				        </li>
 			      </ol>
-			      <p
-            class="- topic/p "
-            id="sBwrGC"
-            outputclass="Endofclause">(End of clause)</p>
+			      <p class="- topic/p " id="sBwrGC" outputclass="Endofclause">(End of clause)</p>
 			      <section class="- topic/section " outputclass="Alternate"><?FM MARKER [Alt] Start?>
 				        <p class="- topic/p " id="UqYhfp"> 
                <i class="+ topic/ph hi-d/i ">Alternate I</i> 

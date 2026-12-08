@@ -4,14 +4,13 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-   <concept
-            class="- topic/topic concept/concept "
+   <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_238_110">
       <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-110</ph> Commercial Satellite Communication (COMSATCOM) Services.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p class="- topic/p " id="d542e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
+         <p class="- topic/p " id="d538e8">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
                <xref base="KOSVKQYR"
                      class="- topic/xref "
                      href="538.273.dita#GSAM_538_273"
@@ -22,7 +21,7 @@ insert the following clause:</p>
 Services (May 2023) </p>
          <ol class="- topic/ol ">
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e18">
+               <p class="- topic/p " id="d538e18">
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i>General background.</i> A Special Item Number
 (SIN) has been established for Commercial Satellite Communications (COMSATCOM)
@@ -31,27 +30,27 @@ services, to make available common COMSATCOM services to all Ordering
 Activities. </p>
             </li>
             <li class="- topic/li " props="Runin">
-               <p class="- topic/p " id="d542e25">
+               <p class="- topic/p " id="d538e25">
                   <ph class="- topic/ph " props="autonumber">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Information
 assurance.</i>
                </p>
                <ol class="- topic/ol ">
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e32">
+                     <p class="- topic/p " id="d538e32">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> The
 Contractor shall demonstrate, to the maximum extent practicable,
 the ability to meet:</p>
                      <ol class="- topic/ol ">
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d542e38">
+                           <p class="- topic/p " id="d538e38">
                               <ph class="- topic/ph " props="autonumber">(i)</ph> The
 Committee on National Security Systems Policy (CNSSP) 12, “National
 Information Assurance Policy for Space Systems used to Support National
 Security Missions,” or</p>
                         </li>
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d542e43">
+                           <p class="- topic/p " id="d538e43">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph> Department of
 Defense Directive (DoDD) 8581.1, “Information Assurance (IA) Policy
 for Space Systems Used by the Department of Defense.”</p>
@@ -59,7 +58,7 @@ for Space Systems Used by the Department of Defense.”</p>
                      </ol>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e48">
+                     <p class="- topic/p " id="d538e48">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> The Contractor
 shall demonstrate the ability to comply with the Federal Information
 Security Management Act of 2002 as implemented by Federal Information
@@ -69,7 +68,7 @@ ordering activity requirements, at a minimum, all services shall
 meet the requirements assigned against:</p>
                      <ol class="- topic/ol ">
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d542e54">
+                           <p class="- topic/p " id="d538e54">
                               <ph class="- topic/ph " props="autonumber">(i)</ph> A low-impact information
 system (per FIPS 200) that is described in the current revision
 of National Institute of Standards and Technology (NIST) Special
@@ -77,7 +76,7 @@ Publication (SP) 800-53, “Recommended Security Controls for Federal
 Information Systems and Organizations,” or</p>
                         </li>
                         <li class="- topic/li ">
-                           <p class="- topic/p " id="d542e59">
+                           <p class="- topic/p " id="d538e59">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph> A Mission Assurance
 Category (MAC) III system that is described in the current revision
 of DoD Instruction (DoDI) 8500.2, “Information Assurance Implementation.”</p>
@@ -85,7 +84,7 @@ of DoD Instruction (DoDI) 8500.2, “Information Assurance Implementation.”</p
                      </ol>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e64">
+                     <p class="- topic/p " id="d538e64">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> The Contractor's
 information assurance boundary is where the Contractor's services
 connect to the user terminals/equipment (i.e., includes satellite
@@ -96,7 +95,7 @@ teleport; and terrestrial infrastructure required for service delivery).</p>
                </ol>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e69">
+               <p class="- topic/p " id="d538e69">
                   <ph class="- topic/ph " props="autonumber">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Delivery schedule.</i> The
 Contractor shall deliver COMSATCOM services in accordance with <xref base="id195DB060A6L"
@@ -105,7 +104,7 @@ Contractor shall deliver COMSATCOM services in accordance with <xref base="id195
                         outputclass="fm:ParaNumOnly">552.238-86</xref>.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e79">
+               <p class="- topic/p " id="d538e79">
                   <ph class="- topic/ph " props="autonumber">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Portability.</i> The
 Contractor shall have the capability to redeploy COMSATCOM services,
@@ -115,7 +114,7 @@ ordering activity. When portability is exercised, evidence of equivalent
 net present value (NPV) shall be provided by the Contractor.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e86">
+               <p class="- topic/p " id="d538e86">
                   <ph class="- topic/ph " props="autonumber">(e)</ph>
                   <i class="+ topic/ph hi-d/i ">Flexibility/optimization.</i> The
 Contractor shall have the capability to re-groom resources for spectral,
@@ -128,7 +127,7 @@ re-grooming approaches for ordering activity consideration that
 may increase efficiencies for existing COMSATCOM services.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e93">
+               <p class="- topic/p " id="d538e93">
                   <ph class="- topic/ph " props="autonumber">(f)</ph>
                   <i class="+ topic/ph hi-d/i ">Net ready (interoperability).</i> COMSATCOM
 services shall be consistent with commercial standards and practices.
@@ -139,7 +138,7 @@ may be identified as interoperable on the basis of participation
 in a sponsored interoperability program.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e100">
+               <p class="- topic/p " id="d538e100">
                   <ph class="- topic/ph " props="autonumber">(g)</ph>
                   <i class="+ topic/ph hi-d/i ">Network monitoring
 (Net OPS).</i> The Contractor shall have the capability to electronically
@@ -154,7 +153,7 @@ defined by the ordering activity. Specific reporting requirements
 will be defined by the Ordering Activity.</p>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e107">
+               <p class="- topic/p " id="d538e107">
                   <ph class="- topic/ph " props="autonumber">(h)</ph>
                   <i class="+ topic/ph hi-d/i ">EMI/RFI identification,
 characterization, and geo-location.</i> The Contractor shall have
@@ -169,13 +168,13 @@ and voice communications capability capable of protecting “Sensitive,
 but Unclassified” data.</p>
             </li>
             <li class="- topic/li " props="Runin">
-               <p class="- topic/p " id="d542e114">
+               <p class="- topic/p " id="d538e114">
                   <ph class="- topic/ph " props="autonumber">(i)</ph>
                   <i class="+ topic/ph hi-d/i ">Security.</i>
                </p>
                <ol class="- topic/ol ">
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e121">
+                     <p class="- topic/p " id="d538e121">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> The Contractor
 may be required to obtain/possess varying levels of personnel and
 facility security clearances up to U.S. Government TOP SECRET/Sensitive
@@ -184,7 +183,7 @@ by the National Security Authority of a NATO Member State or Major
 Non-NATO Ally.</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e126">
+                     <p class="- topic/p " id="d538e126">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> For incident resolution
 involving classified matters, the Contractor shall provide appropriately
 cleared staff who can affect COMSATCOM services operations (example:
@@ -195,7 +194,7 @@ requires business impacting decisions (example: Chief Executive
 Officer, Chief Operations Officer, etc.).</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e131">
+                     <p class="- topic/p " id="d538e131">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> When Communications
 Security or Transmission Security equipment or keying material is
 placed in the equipment/terminal shelter, the Contractor shall ensure
@@ -211,7 +210,7 @@ and such individuals have equivalent clearances granted by the local
 host nation.</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e136">
+                     <p class="- topic/p " id="d538e136">
                         <ph class="- topic/ph " props="autonumber">(4)</ph> For classified
 operations security (OPSEC), the Contractor shall ensure that all
 personnel in direct contact with classified OPSEC indicators (example:
@@ -222,7 +221,7 @@ Member State or Major Non-NATO Ally, in accordance with applicable
 security directives and guidelines.</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e141">
+                     <p class="- topic/p " id="d538e141">
                         <ph class="- topic/ph " props="autonumber">(5)</ph> For classified
 requirements, cleared satellite operator staff must have access
 to secure voice communications for emergency purposes. Communications
@@ -237,7 +236,7 @@ access to National Security Agency-approved communications security equipment
 at an agreed alternate facility is acceptable.</p>
                   </li>
                   <li class="- topic/li ">
-                     <p class="- topic/p " id="d542e146">
+                     <p class="- topic/p " id="d538e146">
                         <ph class="- topic/ph " props="autonumber">(6)</ph> The Contractor
 shall have the capability to “mask” or “protect” users against unauthorized
 release of identifying information to any entity that could compromise
@@ -249,7 +248,7 @@ numbers, street addresses, etc.</p>
                </ol>
             </li>
             <li class="- topic/li ">
-               <p class="- topic/p " id="d542e151">
+               <p class="- topic/p " id="d538e151">
                   <ph class="- topic/ph " props="autonumber">(j)</ph>
                   <i class="+ topic/ph hi-d/i ">Third party
 billing for COMSATCOM subscription services.</i>The Contractor shall

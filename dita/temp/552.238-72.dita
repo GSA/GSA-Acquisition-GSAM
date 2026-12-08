@@ -4,8 +4,7 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-	  <concept
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_238_72">
 		    <title class="- topic/title ">
@@ -23,10 +22,7 @@ the following provision:</p>
 are either required by regulation or approved by the Office of Management
 and Budget pursuant to the Paperwork Reduction Act and assigned
 OMB Control No. 3090-0163.</p>
-			      <p
-            class="- topic/p "
-            id="d860e381"
-            outputclass="Endofprovision">(End of provision)</p>
+			      <p class="- topic/p " id="d860e381" outputclass="Endofprovision">(End of provision)</p>
 		    </conbody>
 	  </concept>
 </dita>
