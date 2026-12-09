@@ -3,20 +3,19 @@
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2">
-	  <concept audience="GSAR"
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_270_33">
-		    <title class="- topic/title " xtrc="GSAR">
+		    <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.270-33</ph> Foreign Ownership and Financing Representation for High-Security Leased Space.</title>
 		    <conbody class="- topic/body  concept/conbody ">
-			      <p audience="GSAR" class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
+			      <p class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
                <xref class="- topic/xref "
                      href="570.703.dita#GSAM_570_703"
                      outputclass="fm:ParaNumOnly">570.703</xref> 
             </ph>(c),
 insert the following clause:</p>
-			      <p audience="GSAR" class="- topic/p " outputclass="Ctr_SmCaps">Foreign Ownership
+			      <p class="- topic/p " outputclass="Ctr_SmCaps">Foreign Ownership
 and Financing Representation for High-Security Leased Space (Jun
 2021)</p>
 			      <ol class="- topic/ol ">
@@ -352,7 +351,7 @@ as” name)</p>
 					          </ol>
 				        </li>
 			      </ol>
-			      <p audience="GSAR" class="- topic/p " outputclass="Endofclause">(End of clause)</p>
+			      <p class="- topic/p " outputclass="Endofclause">(End of clause)</p>
 		    </conbody>
 	  </concept>
 </dita>

@@ -4,30 +4,29 @@
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
-	  <concept audience="GSAR"
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_246_70">
-		    <title class="- topic/title " xtrc="GSAR">
+		    <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.246-70</ph> Source Inspection by Quality Approved Manufacturer.</title>
 		    <conbody class="- topic/body  concept/conbody ">
-			      <p audience="GSAR" class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
+			      <p class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
                <xref class="- topic/xref "
                      href="546.302-70.dita#GSAM_546_302_70"
                      outputclass="fm:ParaNumOnly">546.302-70</xref> 
             </ph>,
 insert the following clause:</p>
-			      <p audience="GSAR" class="- topic/p " outputclass="Ctr_SmCaps"> Source Inspection by Quality
+			      <p class="- topic/p " outputclass="Ctr_SmCaps"> Source Inspection by Quality
 Approved Manufacturer (Jul 2009) </p>
 			      <ol class="- topic/ol " id="d888e21">
-				        <li audience="GSAR" class="- topic/li " props="Runin">
-					          <p audience="GSAR" class="- topic/p " id="d880e26">
+				        <li class="- topic/li " props="Runin">
+					          <p class="- topic/p " id="d880e26">
                   <ph class="- topic/ph " props="autonumber">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection
 system and inspection facilities</i>.</p>
 					          <ol class="- topic/ol " id="d888e34">
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e39">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e39">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> The inspection system maintained
 by the Contractor under the Inspection of Supplies—Fixed Price clause
 (FAR 52.246-2) of this contract shall be maintained throughout the
@@ -56,8 +55,8 @@ with a testing laboratory or other facility in the United States,
 acceptable to the Government, to perform the required inspections
 and tests.</p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e48">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e48">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> In addition to the requirements
 in Federal Standard 368, ISO 9001:2000 or as otherwise approved
 by the Government, records shall include the date inspection and
@@ -66,16 +65,16 @@ years after final payment; or (ii) 4 years from the end of the Contractor’s
 fiscal year in which the record was created, whichever period expires
 first.</p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e57">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e57">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> Offerors are required
 to specify, in the space provided elsewhere in this solicitation,
 the name and address of each manufacturing plant or other facility
 where supplies will be available for inspection, indicating the
 item number(s) to which each applies.</p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li " id="i1874385">
-							              <p audience="GSAR" class="- topic/p " id="d880e66">
+						            <li class="- topic/li " id="i1874385">
+							              <p class="- topic/p " id="d880e66">
                         <ph class="- topic/ph " props="autonumber">(4)</ph> The
 Contractor shall provide the Administrative Contracting Officer
 ACO with the name(s) of the individual and an alternate responsible
@@ -86,8 +85,8 @@ names of the replacement individual(s).</p>
 						            </li>
 					          </ol>
 				        </li>
-				        <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p " id="d880e77">
+				        <li class="- topic/li ">
+					          <p class="- topic/p " id="d880e77">
                   <ph class="- topic/ph " props="autonumber">(b)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection by the
 Contractor</i>.The Contractor is required to demonstrate that the
@@ -95,14 +94,14 @@ supplies in the shipment have been subject to and have passed all
 inspections and tests required by the contract and meet the requirements
 of the contract.</p>
 				        </li>
-				        <li audience="GSAR" class="- topic/li " props="Runin">
-					          <p audience="GSAR" class="- topic/p " id="d880e95">
+				        <li class="- topic/li " props="Runin">
+					          <p class="- topic/p " id="d880e95">
                   <ph class="- topic/ph " props="autonumber">(c)</ph>
                   <i class="+ topic/ph hi-d/i ">Inspection
 by Government personnel</i>.</p>
 					          <ol class="- topic/ol " id="d888e103">
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e108">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e108">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> Although the Government
 will normally rely upon the Contractor’s representation as to the
 quality of supplies shipped, it reserves the right under the Inspection
@@ -116,15 +115,12 @@ before the date when supplies will be ready for inspection. Shipment
 shall not be made until inspection by the Government is completed
 and shipment is authorized by the Government.</p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e117">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e117">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> The offeror shall indicate,
 in the spaces provided below, the location(s) at which the supplies
 will be inspected or made available for inspection.</p>
-							              <p audience="GSAR"
-                        class="- topic/p "
-                        id="d880e123"
-                        outputclass="Ctr">INSPECTION
+							              <p class="- topic/p " id="d880e123" outputclass="Ctr">INSPECTION
 POINT</p>
 							              <table class="- topic/table " colsep="0" frame="none" rowsep="0">
 								                <tgroup class="- topic/tgroup "
@@ -159,19 +155,19 @@ POINT</p>
 									                  <thead class="- topic/thead ">
 										                    <row class="- topic/row " rowsep="0">
 											                      <entry class="- topic/entry " colname="1">
-												                        <p audience="GSAR" class="- topic/p " outputclass="CBottom">ITEM
+												                        <p class="- topic/p " outputclass="CBottom">ITEM
 NO(S)</p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="2">
-												                        <p audience="GSAR" class="- topic/p " outputclass="CBottom">NAME
+												                        <p class="- topic/p " outputclass="CBottom">NAME
 OF MANUFACTURER</p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="3">
-												                        <p audience="GSAR" class="- topic/p " outputclass="CBottom">NAME,
+												                        <p class="- topic/p " outputclass="CBottom">NAME,
 ADDRESS (Including County), and</p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="4">
-												                        <p audience="GSAR" class="- topic/p " outputclass="CBottom">TELEPHONE
+												                        <p class="- topic/p " outputclass="CBottom">TELEPHONE
 NUMBER</p>
 											                      </entry>
 										                    </row>
@@ -179,28 +175,28 @@ NUMBER</p>
 									                  <tbody class="- topic/tbody ">
 										                    <row class="- topic/row " rowsep="0">
 											                      <entry class="- topic/entry " colname="1">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e170">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="2">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e179">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="3">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e188">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="4">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e197">____________</cite> 
@@ -209,28 +205,28 @@ NUMBER</p>
 										                    </row>
 										                    <row class="- topic/row " rowsep="0">
 											                      <entry class="- topic/entry " colname="1">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e209">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="2">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e218">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="3">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e227">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="4">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e236">____________</cite> 
@@ -239,28 +235,28 @@ NUMBER</p>
 										                    </row>
 										                    <row class="- topic/row " rowsep="0">
 											                      <entry class="- topic/entry " colname="1">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e248">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="2">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e257">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="3">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e266">____________</cite> 
                                     </p>
 											                      </entry>
 											                      <entry class="- topic/entry " colname="4">
-												                        <p audience="GSAR" class="- topic/p "> 
+												                        <p class="- topic/p "> 
                                        <cite class="- topic/cite "
                                              outputclass="SingleLine"
                                              xtrc="552.246-70_d966e275">____________</cite> 
@@ -271,15 +267,15 @@ NUMBER</p>
 								                </tgroup>
 							              </table>
 							              <note class="- topic/note " type="note">
-								                <p audience="GSAR" class="- topic/p "> 
+								                <p class="- topic/p "> 
                            <i class="+ topic/ph hi-d/i ">NOTE:
 If additional space is needed, the offeror may furnish the requested
 information by an attachment to the offer.</i> 
                         </p>
 							              </note>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e267">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e267">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> During the contract
 period, a Government representative may periodically select samples
 of supplies produced under this contract for Government verification,
@@ -293,14 +289,14 @@ agreeable to both the Contractor and the Government.</p>
 						            </li>
 					          </ol>
 				        </li>
-				        <li audience="GSAR" class="- topic/li " props="Runin">
-					          <p audience="GSAR" class="- topic/p " id="d880e278">
+				        <li class="- topic/li " props="Runin">
+					          <p class="- topic/p " id="d880e278">
                   <ph class="- topic/ph " props="autonumber">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Quality
 deficiencies</i>.</p>
 					          <ol class="- topic/ol " id="d888e286">
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e291">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e291">
                         <ph class="- topic/ph " props="autonumber">(1)</ph> Notwithstanding
 any other clause of this contract concerning the conclusiveness
 of acceptance by the Government, any supplies or production lots
@@ -322,19 +318,19 @@ equitable amount under the circumstances, then the equitable price
 adjustment shall apply to the entire batch or lot of supplies from
 which the nonconforming item was taken.</p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e300">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e300">
                         <ph class="- topic/ph " props="autonumber">(2)</ph> The Contractor may be
 issued a Quality Deficiency Notice (QDN) if:</p>
 							              <ol class="- topic/ol " id="d888e305">
-								                <li audience="GSAR" class="- topic/li ">
-									                  <p audience="GSAR" class="- topic/p " id="d880e310">
+								                <li class="- topic/li ">
+									                  <p class="- topic/p " id="d880e310">
                               <ph class="- topic/ph " props="autonumber">(i)</ph> Supplies in process,
 shipped, or awaiting shipment to fill Government orders are found
 not to comply with contract requirements, or</p>
 								                </li>
-								                <li audience="GSAR" class="- topic/li ">
-									                  <p audience="GSAR" class="- topic/p " id="d880e319">
+								                <li class="- topic/li ">
+									                  <p class="- topic/p " id="d880e319">
                               <ph class="- topic/ph " props="autonumber">(ii)</ph> deficiencies in either
 plant quality or process controls are found. Upon receipt of a QDN,
 the Contractor shall take immediate corrective action and shall
@@ -351,8 +347,8 @@ action in a timely manner may result in termination of the contract.</p>
 								                </li>
 							              </ol>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e330">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e330">
                         <ph class="- topic/ph " props="autonumber">(3)</ph> This contract may be
 terminated for default if subsequent Government inspection discloses
 that plant quality or process controls are not being maintained,
@@ -362,8 +358,8 @@ of this clause.</p>
 						            </li>
 					          </ol>
 				        </li>
-				        <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p " id="d880e341">
+				        <li class="- topic/li ">
+					          <p class="- topic/p " id="d880e341">
                   <ph class="- topic/ph " props="autonumber">(e)</ph>
                   <i class="+ topic/ph hi-d/i ">Additional cost
 for inspection and testing</i>. The Contractor shall be charged
@@ -391,8 +387,8 @@ any agency other than GSA, the charges indicated above may be used,
 or the agency may assess the actual cost of performing the inspection
 and testing.</p>
 				        </li>
-				        <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p " id="d880e353">
+				        <li class="- topic/li ">
+					          <p class="- topic/p " id="d880e353">
                   <ph class="- topic/ph " props="autonumber">(f)</ph>
                   <i class="+ topic/ph hi-d/i ">Responsibility for
 rejected supplies</i>. When the Contractor fails to remove or provide
@@ -403,15 +399,15 @@ in taking such measures as are expedient to avoid unnecessary loss
 to the Contractor. In addition to the remedies provided in FAR 52.246-2,
 supplies may be—</p>
 					          <ol class="- topic/ol " id="d888e361">
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e366">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e366">
                         <ph class="- topic/ph " props="autonumber">(1)</ph>
                         <i class="+ topic/ph hi-d/i ">Stored
 and charged against the Contractor’s account;</i>
                      </p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e378">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e378">
                         <ph class="- topic/ph " props="autonumber">(2)</ph>
                         <i class="+ topic/ph hi-d/i ">Reshipped to the
 Contractor at its expense (any additional expense incurred by the
@@ -419,16 +415,16 @@ Government or the freight carrier caused by the refusal of the Contractor
 to accept their return shall also be charged against the Contractor’s account);</i>
                      </p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e390">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e390">
                         <ph class="- topic/ph " props="autonumber">(3)</ph>
                         <i class="+ topic/ph hi-d/i ">Sold to the highest
 bidder on the open market and the proceeds applied against the accumulated
 storage and other costs, including the cost of the sale; or</i>
                      </p>
 						            </li>
-						            <li audience="GSAR" class="- topic/li ">
-							              <p audience="GSAR" class="- topic/p " id="d880e402">
+						            <li class="- topic/li ">
+							              <p class="- topic/p " id="d880e402">
                         <ph class="- topic/ph " props="autonumber">(4)</ph>
                         <i class="+ topic/ph hi-d/i ">Otherwise disposed
 of by the Government.</i>
@@ -436,8 +432,8 @@ of by the Government.</i>
 						            </li>
 					          </ol>
 				        </li>
-				        <li audience="GSAR" class="- topic/li ">
-					          <p audience="GSAR" class="- topic/p " id="d880e416">
+				        <li class="- topic/li ">
+					          <p class="- topic/p " id="d880e416">
                   <ph class="- topic/ph " props="autonumber">(g)</ph>
                   <i class="+ topic/ph hi-d/i ">Subcontracting requirements</i>.
 The Contractor shall insert in any subcontracts the inspection or
@@ -448,18 +444,18 @@ any subcontractor with the provisions set forth in paragraphs (a) through
 (d) of this clause and the Inspection of Supplies—Fixed Price clause.</p>
 				        </li>
 			      </ol>
-			      <p audience="GSAR" class="- topic/p ">* <i class="+ topic/ph hi-d/i ">Normally insert 12 months as the period
+			      <p class="- topic/p ">* <i class="+ topic/ph hi-d/i ">Normally insert 12 months as the period
 during which defective or otherwise nonconforming supplies must
 be replaced. However, when the supplies being bought have a shelf
 life of less than 1 year, you should use the shelf-life period,
 or in the instance where you reasonably expect a longer period to
 be available, you should use the longer period.</i> 
          </p>
-			      <p audience="GSAR" class="- topic/p "> 
+			      <p class="- topic/p "> 
             <i class="+ topic/ph hi-d/i ">** The rates to be inserted are established
 by the Commissioner of the Federal Acquisition Service or a designee.</i> 
          </p>
-			      <p audience="GSAR" class="- topic/p " outputclass="Endofclause">(End of clause)</p>
+			      <p class="- topic/p " outputclass="Endofclause">(End of clause)</p>
 		    </conbody>
 	  </concept>
 </dita>

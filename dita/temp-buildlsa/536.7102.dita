@@ -5,13 +5,12 @@
       ditaarch:DITAArchVersion="1.2"
       domains="(topic task)                            (topic concept)                            (topic concept glossentry)                            (topic concept glossgroup)                            (topic reference)                            (topic troubleshooting++task) (topic task)                            (topic abbrev-d)                            a(props deliveryTarget)                            (topic equation-d)                            (topic hazard-d)                            (topic hi-d)                            (topic indexing-d)                            (topic markup-d)                            (topic mathml-d)                            (topic pr-d)                            (topic relmgmt-d)                            (topic sw-d)                            (topic svg-d)                            (topic ui-d)                            (topic ut-d)                            (topic markup-d xml-d)                            (topic task strictTaskbody-c)   ">
    <concept id="GSAM_536_7102"
-            audience="GSAR"
             ditaarch:DITAArchVersion="1.2"
             class="- topic/topic concept/concept ">
-      <title class="- topic/title " xtrc="GSAR" xtrf="GSAR">
+      <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">536.7102</ph> Definitions.</title>
       <conbody class="- topic/body  concept/conbody ">
-         <p id="id201HH08M01E" audience="GSAR" class="- topic/p ">As used in this
+         <p id="id201HH08M01E" class="- topic/p ">As used in this
 subpart—</p>
          <p class="- topic/p ">“CMc Contingency Allowance (CCA)” means an allowance for the
 exclusive use of the construction contractor to cover reimbursable

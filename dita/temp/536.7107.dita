@@ -3,12 +3,12 @@
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita>
    <concept id="GSAM_536_7107" class="- topic/topic concept/concept ">
-      <title class="- topic/title " xtrc="GSAR" xtrf="GSAR"> 
+      <title class="- topic/title "> 
          <ph class="- topic/ph " props="autonumber">536.7107</ph> Contract Clauses (FAR DEVIATION).</title>
       <conbody class="- topic/body  concept/conbody ">
-         <ol audience="GSAR" class="- topic/ol ">
-            <li id="HhzcME" audience="GSAR" class="- topic/li ">
-					          <p id="id201I9G00CSP" audience="GSAR" class="- topic/p "> 
+         <ol class="- topic/ol ">
+            <li id="HhzcME" class="- topic/li ">
+					          <p id="id201I9G00CSP" class="- topic/p "> 
                   <ph props="autonumber" class="- topic/ph ">(a)</ph> 
                   <i class="+ topic/ph hi-d/i ">FAR deviation</i>. GSA has a deviation from FAR <xref scope="external"
                         format="html"
@@ -26,8 +26,8 @@
                         scope="external"
                         class="- topic/xref ">52.216-17</xref>.</p>
 				        </li>
-            <li id="dgftdc" audience="GSAR" class="- topic/li ">
-					          <p id="id201I9G00I28" audience="GSAR" class="- topic/p ">
+            <li id="dgftdc" class="- topic/li ">
+					          <p id="id201I9G00I28" class="- topic/p ">
                   <ph props="autonumber" class="- topic/ph ">(b)</ph>Insert a
 clause substantially the same as the clause at <xref href="552.236-80.dita#GSAM_552_236_80"
                         base="id201IB070D8F"

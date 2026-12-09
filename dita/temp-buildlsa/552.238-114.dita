@@ -2,10 +2,8 @@
 <!DOCTYPE dita
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita>
-   <concept audience="GSAR"
-            id="GSAM_552_238_114"
-            class="- topic/topic concept/concept ">
-      <title class="- topic/title " xtrc="GSAR">
+   <concept id="GSAM_552_238_114" class="- topic/topic concept/concept ">
+      <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-114</ph> Use of Federal Supply Schedule Contracts by Eligible Non-Federal Entities. </title>
       <conbody class="- topic/body  concept/conbody ">
          <p class="- topic/p " id="p-108">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph ">
@@ -15,7 +13,7 @@
             </ph>, insert the following clause:</p>
          <p outputclass="Ctr_SmCaps" class="- topic/p ">Use of Federal Supply Schedule Contracts by Eligible Non-Federal Entities (Mar 2024) </p>
          <ol class="- topic/ol ">
-            <li audience="GSAR" class="- topic/li ">
+            <li class="- topic/li ">
                <p class="- topic/p " id="p-109">
                   <ph props="autonumber" class="- topic/ph ">(a)</ph>
                   <i class="+ topic/ph hi-d/i ">Definition</i> — <i class="+ topic/ph hi-d/i ">Non-Federal entity,</i> as used in this clause, means any State, local, territorial, or Tribal government, or any instrumentality thereof (including any local educational agency or institution of higher education); and any other non-Federal organization ( <i class="+ topic/ph hi-d/i ">e.g.,</i> a qualified nonprofit agency as defined in <xref href="https://www.govinfo.gov/link/uscode/40/502"
@@ -23,12 +21,12 @@
                         scope="external"
                         class="- topic/xref ">40 U.S.C. 502(b)</xref>).</p>
             </li>
-            <li audience="GSAR" class="- topic/li ">
+            <li class="- topic/li ">
                <ph platform="hide" props="autonumber" class="- topic/ph ">(b)</ph>
                <p class="- topic/p " id="p-110">
                   <i class="+ topic/ph hi-d/i ">Responsibilities.</i> Eligible non-Federal entities are responsible for complying with— </p>
                <ol class="- topic/ol ">
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-111">
                         <ph props="autonumber" class="- topic/ph ">(1)</ph>FSS ordering guidance. Information about GSA's FSS contracts, including ordering guidance is available at <i class="+ topic/ph hi-d/i ">
                            <xref href="https://www.gsa.gov/schedules"
@@ -36,7 +34,7 @@
                                  scope="external"
                                  class="- topic/xref ">https://www.gsa.gov/​schedules</xref>;</i> and </p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-112">
                         <ph props="autonumber" class="- topic/ph ">(2)</ph>Any conditions of the underlying authority(ies) supporting the use of FSS contracts ( <i class="+ topic/ph hi-d/i ">e.g.,</i>
                         <xref href="https://www.govinfo.gov/link/uscode/40/502"
@@ -52,26 +50,26 @@
                   <i class="+ topic/ph hi-d/i ">Acceptance.</i>
                </p>
                <ol class="- topic/ol ">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d546e68">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d542e68">
                         <ph props="autonumber" class="- topic/ph ">(1)</ph>The Contractor is encouraged, but not obligated, to accept orders from eligible non-Federal entities under this contract. The Contractor may, within 5 business days of receipt of an order, reject an order from an eligible non-Federal entity for any reason. However, purchase card orders must be rejected within 24 hours of receipt of the order. Failure to reject an order within these timeframes shall constitute acceptance.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-114">
                         <ph props="autonumber" class="- topic/ph ">(2)</ph>The Contractor is encouraged, but not obligated, to enter into blanket purchase agreements (BPAs) with eligible non-Federal entities under the terms of this contract. The Contractor should respond to any requests to enter into a BPA within 5 business days of receipt of the request.</p>
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li ">
+            <li class="- topic/li ">
                <p class="- topic/p " id="p-115">
                   <ph props="autonumber" class="- topic/ph ">(d)</ph>
                   <i class="+ topic/ph hi-d/i ">Conditions of acceptance.</i> If the Contractor accepts an order from or enters into a BPA with an eligible non-Federal entity under this contract, the following conditions apply: </p>
                <ol class="- topic/ol ">
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-116">
                         <ph props="autonumber" class="- topic/ph ">(1)</ph>For orders, a separate contract is formed between the Contractor and the eligible non-Federal entity (herein “the parties”). For BPAs, a separate agreement is formed between the parties.</p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-117">
                         <ph props="autonumber" class="- topic/ph ">(2)</ph>The resultant order or BPA shall incorporate by reference all the terms and conditions of this contract except for:</p>
                      <ol class="- topic/ol ">
@@ -100,22 +98,22 @@
                   </li>
                </ol>
             </li>
-            <li audience="GSAR" class="- topic/li ">
+            <li class="- topic/li ">
                <p class="- topic/p " id="p-122">
                   <ph props="autonumber" class="- topic/ph ">(e)</ph>
                   <i class="+ topic/ph hi-d/i ">Additional terms and conditions.</i> Terms and conditions required by statute, ordinance, regulation, or as otherwise required by an eligible non-Federal entity may be made a part of an order or a BPA to the extent that these terms and conditions do not conflict with the terms and conditions of this contract. The Contractor should review any such additional terms and conditions prior to accepting an order or entering into a BPA with an eligible non-Federal entity. </p>
             </li>
-            <li audience="GSAR" props="Runin" class="- topic/li ">
+            <li props="Runin" class="- topic/li ">
                <p class="- topic/p " id="p-123">
                   <ph props="autonumber" class="- topic/ph ">(f)</ph>
                   <i class="+ topic/ph hi-d/i ">Payment.</i>
                </p>
                <ol class="- topic/ol ">
-                  <li audience="GSAR" class="- topic/li ">
-                     <p class="- topic/p " audience="GSAR" id="d546e136">
+                  <li class="- topic/li ">
+                     <p class="- topic/p " id="d542e136">
                         <ph props="autonumber" class="- topic/ph ">(1)</ph>The Contractor is responsible for obtaining all payments due to the Contractor from the eligible non-Federal entity under the terms and conditions of the order or the BPA entered into under this contract, without recourse to the U.S. Government or any of its agencies that awarded this contract or administer this contract. </p>
                   </li>
-                  <li audience="GSAR" class="- topic/li ">
+                  <li class="- topic/li ">
                      <p class="- topic/p " id="p-124">
                         <ph props="autonumber" class="- topic/ph ">(2)</ph>If an eligible non-Federal entity is subject to a State prompt payment law, the terms and conditions of the applicable State law apply to the orders placed under this contract by such entities. If an eligible non-Federal entity is not subject to a State prompt payment law, the terms and conditions of paragraph (i) of the GSAR clause at <xref outputclass="fm:ParaNumOnly"
                               href="552.212-4.dita"
@@ -131,7 +129,7 @@
                         class="- topic/xref "/>, Industrial Funding Fee and Sales Reporting, apply to any sales to eligible non-Federal entities under this contract. </p>
             </li>
          </ol>
-         <p audience="GSAR" outputclass="Endofclause" class="- topic/p ">(End of clause)</p>
+         <p outputclass="Endofclause" class="- topic/p ">(End of clause)</p>
       </conbody>
    </concept>
 </dita>

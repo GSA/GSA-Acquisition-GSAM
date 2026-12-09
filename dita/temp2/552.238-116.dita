@@ -3,11 +3,10 @@
   PUBLIC "-//OASIS//DTD DITA Composite//EN" "ditabase.dtd">
 <dita xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/"
       ditaarch:DITAArchVersion="1.2">
-	  <concept audience="GSAR"
-            class="- topic/topic concept/concept "
+	  <concept class="- topic/topic concept/concept "
             ditaarch:DITAArchVersion="1.2"
             id="GSAM_552_238_116">
-		    <title class="- topic/title " xtrc="GSAR">
+		    <title class="- topic/title ">
          <ph class="- topic/ph " props="autonumber">552.238-116</ph> Option to Extend the Term of the FSS Contract.</title>
 		    <conbody class="- topic/body  concept/conbody ">
 			      <p class="- topic/p ">As prescribed in <ph outputclass="ClauseProvisionXREF" class="- topic/ph "> 
